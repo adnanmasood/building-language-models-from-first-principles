@@ -1,0 +1,24 @@
+part: 9
+tier: spark
+seed: 42
+model: drm-gpt3m-350m
+launch_flagship: true
+prediction_path: results/part09/prediction-spark.json
+data:
+  dataset: HuggingFaceFW/fineweb-edu/sample-10BT
+  shards_manifest: data/fineweb/shards/manifest.json
+  validation_jsonl: data/fineweb/heldout/documents.jsonl
+  tokenizer: data/fineweb/tokenizer.json
+  manifest: data/fineweb/manifest.json
+training:
+  device: cuda
+  batch_size: 2
+  context_length: 2048
+  gradient_accumulation: 32
+  learning_rate: 0.0006
+  weight_decay: 0.1
+  warmup_steps: 100
+  precision: bf16
+  checkpoint_every: 100
+  log_every: 10
+  deterministic: false

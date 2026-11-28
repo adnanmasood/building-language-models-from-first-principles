@@ -1,0 +1,27 @@
+# Independent matched schedule experiment; never part of the architecture staircase.
+part: 10
+experiment: schedule_ablation
+tier: smoke
+seed: 42
+model:
+  d_model: 16
+  n_layers: 1
+  n_heads: 4
+  context_length: 32
+  dropout: 0.1
+training:
+  device: cpu
+  precision: fp32
+  steps: 12
+  batch_size: 4
+  context_length: 32
+  learning_rate: 0.001
+  weight_decay: 0.01
+  warmup_steps: 2
+  min_lr_ratio: 0.1
+  schedule: cosine
+  checkpoint_every: 4
+  log_every: 4
+  deterministic: true
+wsd:
+  decay_steps: 3

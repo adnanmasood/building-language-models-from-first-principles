@@ -1,0 +1,31 @@
+# Explicit substantial run: two matched 125M models, >=1B dense training targets each.
+# Run only after the GPU pilot and prepared FineWeb/tokenizer identity checks.
+part: 10
+experiment: schedule_ablation
+tier: spark
+seed: 42
+model: drm-gpt-125m
+target_tokens: 1000000000
+allow_repeat_dataset: false
+training:
+  device: cuda
+  precision: bf16
+  batch_size: 4
+  context_length: 2048
+  gradient_accumulation: 16
+  learning_rate: 0.0006
+  weight_decay: 0.1
+  warmup_steps: 100
+  min_lr_ratio: 0.1
+  schedule: cosine
+  checkpoint_every: 100
+  log_every: 10
+  deterministic: false
+wsd:
+  decay_fraction: 0.2
+data:
+  dataset: HuggingFaceFW/fineweb-edu/sample-10BT
+  shards_manifest: data/fineweb/shards/manifest.json
+  validation_jsonl: data/fineweb/heldout/documents.jsonl
+  tokenizer: data/fineweb/tokenizer.json
+  manifest: data/fineweb/manifest.json

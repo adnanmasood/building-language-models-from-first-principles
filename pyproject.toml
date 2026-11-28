@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drm-lm"
+version = "0.1.0"
+description = "Building Language Models from First Principles: reproducible teaching implementations"
+requires-python = ">=3.11"
+dependencies = ["numpy>=2.1", "torch>=2.6", "PyYAML>=6.0", "matplotlib>=3.9", "scipy>=1.14", "regex>=2024.11"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.3"]
+fidelity = ["transformers>=4.48,<6", "tiktoken>=0.8", "safetensors>=0.5"]
+data = ["datasets>=3.2"]
+benchmark = ["lm-eval>=0.4"]
+
+[project.scripts]
+drm = "drm.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["unit: offline mathematical and shape checks", "fidelity: published checkpoint or tokenizer compatibility", "slow: training, resume, and corpus checks"]
+addopts = "-ra"
+

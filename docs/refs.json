@@ -1,0 +1,698 @@
+{
+  "schema_version": 1,
+  "checked_on": "2026-11-16",
+  "policy": "Stable global reference numbers. Local chapter numbering may map to these IDs. Metadata/abstract checks are not full-text verification of every mathematical derivation. Runtime revisions and claims need their own evidence.",
+  "references": [
+    {
+      "number": 1,
+      "id": "shannon1951",
+      "title": "Prediction and Entropy of Printed English",
+      "year": 1951,
+      "ieee": "C. E. Shannon, “Prediction and Entropy of Printed English,” Bell System Technical Journal, vol. 30, no. 1, pp. 50–64, Jan. 1951. doi: 10.1002/j.1538-7305.1951.tb01366.x.",
+      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1002/j.1538-7305.1951.tb01366.x",
+      "parts": [
+        0,
+        1
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Publisher metadata and abstract: next-letter prediction experiments inform entropy estimates.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": false
+    },
+    {
+      "number": 2,
+      "id": "kneser1995",
+      "title": "Improved Backing-off for M-gram Language Modeling",
+      "year": 1995,
+      "ieee": "R. Kneser and H. Ney, “Improved Backing-off for M-gram Language Modeling,” in Proc. IEEE ICASSP, pp. 181–184, 1995.",
+      "url": "https://www-i6.informatik.rwth-aachen.de/publications/download/951/Kneser-ICASSP-1995.pdf",
+      "parts": [
+        1
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Author-institution PDF and BibTeX: continuation-aware backing-off distributions address sparse events.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": false
+    },
+    {
+      "number": 3,
+      "id": "bengio2003",
+      "title": "A Neural Probabilistic Language Model",
+      "year": 2003,
+      "ieee": "Y. Bengio, R. Ducharme, P. Vincent, and C. Jauvin, “A Neural Probabilistic Language Model,” Journal of Machine Learning Research, vol. 3, pp. 1137–1155, 2003.",
+      "url": "https://jmlr.org/papers/v3/bengio03a.html",
+      "parts": [
+        3
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Journal metadata and abstract: jointly learned distributed word representations and sequence probabilities.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": false
+    },
+    {
+      "number": 4,
+      "id": "rumelhart1986",
+      "title": "Learning representations by back-propagating errors",
+      "year": 1986,
+      "ieee": "D. E. Rumelhart, G. E. Hinton, and R. J. Williams, “Learning representations by back-propagating errors,” Nature, vol. 323, pp. 533–536, 1986. doi: 10.1038/323533a0.",
+      "url": "https://www.nature.com/articles/323533a0",
+      "parts": [
+        2
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Publisher-indexed metadata and author publication page verify identity; direct publisher page had an authentication redirect.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": false
+    },
+    {
+      "number": 5,
+      "id": "hochreiter1997",
+      "title": "Long Short-Term Memory",
+      "year": 1997,
+      "ieee": "S. Hochreiter and J. Schmidhuber, “Long Short-Term Memory,” Neural Computation, vol. 9, no. 8, pp. 1735–1780, 1997. doi: 10.1162/neco.1997.9.8.1735.",
+      "url": "https://doi.org/10.1162/neco.1997.9.8.1735",
+      "parts": [
+        4
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Publisher-indexed metadata and abstract verified; direct DOI access was forbidden. Original architecture is historical context, not a guarantee for this experiment.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": false
+    },
+    {
+      "number": 6,
+      "id": "pascanu2013",
+      "title": "On the difficulty of training recurrent neural networks",
+      "year": 2013,
+      "ieee": "R. Pascanu, T. Mikolov, and Y. Bengio, “On the difficulty of training recurrent neural networks,” in Proc. ICML, PMLR, vol. 28, no. 3, pp. 1310–1318, 2013.",
+      "url": "https://proceedings.mlr.press/v28/pascanu13.html",
+      "parts": [
+        4
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Proceedings metadata and abstract: vanishing/exploding-gradient analysis and clipping motivation.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": false
+    },
+    {
+      "number": 7,
+      "id": "bahdanau2014",
+      "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+      "year": 2014,
+      "ieee": "D. Bahdanau, K. Cho, and Y. Bengio, “Neural Machine Translation by Jointly Learning to Align and Translate,” arXiv:1409.0473, 2014.",
+      "url": "https://arxiv.org/abs/1409.0473",
+      "parts": [
+        5
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Author-submitted preprint metadata/abstract; distinguish 2014 preprint from the commonly cited ICLR 2015 work.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": false
+    },
+    {
+      "number": 8,
+      "id": "vaswani2017",
+      "title": "Attention Is All You Need",
+      "year": 2017,
+      "ieee": "A. Vaswani et al., “Attention Is All You Need,” arXiv:1706.03762, 2017.",
+      "url": "https://arxiv.org/abs/1706.03762",
+      "parts": [
+        0,
+        5,
+        6
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Author-submitted paper metadata/abstract: attention-based encoder-decoder architecture without recurrence or convolution.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": false
+    },
+    {
+      "number": 9,
+      "id": "devlin2018",
+      "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "year": 2018,
+      "ieee": "J. Devlin, M.-W. Chang, K. Lee, and K. Toutanova, “BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding,” arXiv:1810.04805, 2018.",
+      "url": "https://arxiv.org/abs/1810.04805",
+      "parts": [
+        6
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Preprint metadata/abstract verified; revised 2019 version. ACL landing page timed out, so this bibliography cites the verified preprint.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": false
+    },
+    {
+      "number": 10,
+      "id": "radford2019",
+      "title": "Language Models are Unsupervised Multitask Learners",
+      "year": 2019,
+      "ieee": "A. Radford, J. Wu, R. Child, D. Luan, D. Amodei, and I. Sutskever, “Language Models are Unsupervised Multitask Learners,” OpenAI, technical report, 2019.",
+      "url": "https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf",
+      "parts": [
+        7,
+        8,
+        10
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Official report PDF: GPT-2 training/architecture and zero-shot evaluation context; published scores are not matched-protocol results for DRM.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": false
+    },
+    {
+      "number": 11,
+      "id": "brown2020",
+      "title": "Language Models are Few-Shot Learners",
+      "year": 2020,
+      "ieee": "T. B. Brown et al., “Language Models are Few-Shot Learners,” arXiv:2005.14165, 2020.",
+      "url": "https://arxiv.org/abs/2005.14165",
+      "parts": [
+        9,
+        10
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Author preprint metadata/abstract: large autoregressive models evaluated with task examples in context.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": false
+    },
+    {
+      "number": 12,
+      "id": "kaplan2020",
+      "title": "Scaling Laws for Neural Language Models",
+      "year": 2020,
+      "ieee": "J. Kaplan et al., “Scaling Laws for Neural Language Models,” arXiv:2001.08361, 2020.",
+      "url": "https://arxiv.org/abs/2001.08361",
+      "parts": [
+        9
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Preprint metadata/abstract: empirical scaling relationships; not a guarantee of this small ladder’s forecast accuracy.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": false
+    },
+    {
+      "number": 13,
+      "id": "hoffmann2022",
+      "title": "Training Compute-Optimal Large Language Models",
+      "year": 2022,
+      "ieee": "J. Hoffmann et al., “Training Compute-Optimal Large Language Models,” arXiv:2203.15556, 2022.",
+      "url": "https://arxiv.org/abs/2203.15556",
+      "parts": [
+        9
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Preprint metadata/abstract: study across hundreds of model/data configurations, motivating joint parameter/data scaling.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": false
+    },
+    {
+      "number": 14,
+      "id": "olsson2022",
+      "title": "In-context Learning and Induction Heads",
+      "year": 2022,
+      "ieee": "C. Olsson et al., “In-context Learning and Induction Heads,” arXiv:2209.11895, 2022.",
+      "url": "https://arxiv.org/abs/2209.11895",
+      "parts": [
+        9
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Author preprint metadata/abstract: induction mechanisms and observed training transitions in studied models; not a promised DRM outcome.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": false
+    },
+    {
+      "number": 15,
+      "id": "zhang2019",
+      "title": "Root Mean Square Layer Normalization",
+      "year": 2019,
+      "ieee": "B. Zhang and R. Sennrich, “Root Mean Square Layer Normalization,” arXiv:1910.07467, 2019.",
+      "url": "https://arxiv.org/abs/1910.07467",
+      "parts": [
+        10
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Preprint metadata/abstract: RMS-based normalization without mean centering.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": false
+    },
+    {
+      "number": 16,
+      "id": "su2021",
+      "title": "RoFormer: Enhanced Transformer with Rotary Position Embedding",
+      "year": 2021,
+      "ieee": "J. Su et al., “RoFormer: Enhanced Transformer with Rotary Position Embedding,” arXiv:2104.09864, 2021.",
+      "url": "https://arxiv.org/abs/2104.09864",
+      "parts": [
+        10
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Preprint metadata/abstract: rotary positional encoding. Long-context quality still requires measurement.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": false
+    },
+    {
+      "number": 17,
+      "id": "shazeer2020",
+      "title": "GLU Variants Improve Transformer",
+      "year": 2020,
+      "ieee": "N. Shazeer, “GLU Variants Improve Transformer,” arXiv:2002.05202, 2020.",
+      "url": "https://arxiv.org/abs/2002.05202",
+      "parts": [
+        10
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Preprint metadata/abstract: gated feed-forward variants including SwiGLU, evaluated in the paper’s setting.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": false
+    },
+    {
+      "number": 18,
+      "id": "ainslie2023",
+      "title": "GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints",
+      "year": 2023,
+      "ieee": "J. Ainslie et al., “GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints,” arXiv:2305.13245, 2023.",
+      "url": "https://arxiv.org/abs/2305.13245",
+      "parts": [
+        10
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Preprint metadata/abstract: grouped key/value heads between multi-head and multi-query designs.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": false
+    },
+    {
+      "number": 19,
+      "id": "dao2022",
+      "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+      "year": 2022,
+      "ieee": "T. Dao, D. Y. Fu, S. Ermon, A. Rudra, and C. Ré, “FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness,” arXiv:2205.14135, 2022.",
+      "url": "https://arxiv.org/abs/2205.14135",
+      "parts": [
+        8
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Preprint metadata/abstract: exact attention with IO-aware implementation; not evidence that a particular SDPA call used that kernel.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": false
+    },
+    {
+      "number": 20,
+      "id": "eldan2023",
+      "title": "TinyStories: How Small Can Language Models Be and Still Speak Coherent English?",
+      "year": 2023,
+      "ieee": "R. Eldan and Y. Li, “TinyStories: How Small Can Language Models Be and Still Speak Coherent English?” arXiv:2305.07759, 2023.",
+      "url": "https://arxiv.org/abs/2305.07759",
+      "parts": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Preprint metadata/abstract: synthetic short-story corpus and small-model experiments. The paper’s findings are distinct from DRM results.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": false
+    },
+    {
+      "number": 21,
+      "id": "penedo2024",
+      "title": "The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale",
+      "year": 2024,
+      "ieee": "G. Penedo et al., “The FineWeb Datasets: Decanting the Web for the Finest Text Data at Scale,” arXiv:2406.17557, 2024.",
+      "url": "https://arxiv.org/abs/2406.17557",
+      "parts": [
+        7,
+        8
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Preprint metadata/abstract: web-data curation and ablation context; exact chosen dataset revision comes from the run manifest.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": false
+    },
+    {
+      "number": 22,
+      "id": "loshchilov2017",
+      "title": "Decoupled Weight Decay Regularization",
+      "year": 2017,
+      "ieee": "I. Loshchilov and F. Hutter, “Decoupled Weight Decay Regularization,” arXiv:1711.05101, 2017, revised 2019.",
+      "url": "https://arxiv.org/abs/1711.05101",
+      "parts": [
+        8
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Preprint metadata/abstract: decoupling weight decay from adaptive optimization; distinguish preprint date from 2019 publication convention.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": false
+    },
+    {
+      "number": 23,
+      "id": "xiong2020",
+      "title": "On Layer Normalization in the Transformer Architecture",
+      "year": 2020,
+      "ieee": "R. Xiong et al., “On Layer Normalization in the Transformer Architecture,” arXiv:2002.04745, 2020.",
+      "url": "https://arxiv.org/abs/2002.04745",
+      "parts": [
+        6
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Preprint metadata/abstract: normalization-placement and optimization analysis, not a universal no-warmup guarantee.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": false
+    },
+    {
+      "number": 24,
+      "id": "salazar2019",
+      "title": "Masked Language Model Scoring",
+      "year": 2019,
+      "ieee": "J. Salazar, D. Liang, T. Q. Nguyen, and K. Kirchhoff, “Masked Language Model Scoring,” arXiv:1910.14659, 2019.",
+      "url": "https://arxiv.org/abs/1910.14659",
+      "parts": [
+        6
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Preprint metadata/abstract: pseudo-log-likelihood scores tokens conditioned on both sides; not directly causal likelihood.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": false
+    },
+    {
+      "number": 25,
+      "id": "sennrich2015",
+      "title": "Neural Machine Translation of Rare Words with Subword Units",
+      "year": 2015,
+      "ieee": "R. Sennrich, B. Haddow, and A. Birch, “Neural Machine Translation of Rare Words with Subword Units,” arXiv:1508.07909, 2015, revised 2016.",
+      "url": "https://arxiv.org/abs/1508.07909",
+      "parts": [
+        7
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Preprint metadata/abstract: BPE-style subword segmentation in machine translation; GPT-2’s byte/regex details require its own implementation source.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": false
+    },
+    {
+      "number": 26,
+      "id": "holtzman2019",
+      "title": "The Curious Case of Neural Text Degeneration",
+      "year": 2019,
+      "ieee": "A. Holtzman, J. Buys, L. Du, M. Forbes, and Y. Choi, “The Curious Case of Neural Text Degeneration,” arXiv:1904.09751, 2019, revised 2020.",
+      "url": "https://arxiv.org/abs/1904.09751",
+      "parts": [
+        7
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Preprint metadata/abstract: decoding and nucleus sampling. It does not establish a universally optimal sampler for DRM.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": false
+    },
+    {
+      "number": 27,
+      "id": "henry2020",
+      "title": "Query-Key Normalization for Transformers",
+      "year": 2020,
+      "ieee": "A. Henry, P. R. Dachapally, S. Pawar, and Y. Chen, “Query-Key Normalization for Transformers,” arXiv:2010.04245, 2020.",
+      "url": "https://arxiv.org/abs/2010.04245",
+      "parts": [
+        10
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Preprint metadata/abstract: query/key normalization variant. Document the actual normalization and scaling used in DRM rather than conflating variants.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": false
+    },
+    {
+      "number": 28,
+      "id": "glorot2010",
+      "title": "Understanding the difficulty of training deep feedforward neural networks",
+      "year": 2010,
+      "ieee": "X. Glorot and Y. Bengio, “Understanding the difficulty of training deep feedforward neural networks,” in Proc. AISTATS, PMLR, vol. 9, pp. 249–256, 2010.",
+      "url": "https://proceedings.mlr.press/v9/glorot10a.html",
+      "parts": [
+        3
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Proceedings metadata/abstract: activation and initialization effects in deep networks.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": false
+    },
+    {
+      "number": 29,
+      "id": "he2015",
+      "title": "Delving Deep into Rectifiers: Surpassing Human-Level Performance on ImageNet Classification",
+      "year": 2015,
+      "ieee": "K. He, X. Zhang, S. Ren, and J. Sun, “Delving Deep into Rectifiers: Surpassing Human-Level Performance on ImageNet Classification,” arXiv:1502.01852, 2015.",
+      "url": "https://arxiv.org/abs/1502.01852",
+      "parts": [
+        3
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Preprint metadata/abstract: rectifier-aware initialization; not a universal tanh saturation remedy.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": false
+    },
+    {
+      "number": 30,
+      "id": "nvidia_spark",
+      "title": "DGX Spark Hardware Overview",
+      "year": null,
+      "ieee": "NVIDIA, “Hardware Overview,” DGX Spark User Guide, online documentation.",
+      "url": "https://docs.nvidia.com/dgx/dgx-spark/hardware.html",
+      "parts": [
+        0,
+        8,
+        10
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Official specification page confirms 128 GB LPDDR5x unified memory and 273 GB/s nominal bandwidth. It does not measure DRM throughput or energy.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": true
+    },
+    {
+      "number": 31,
+      "id": "torch_sdpa",
+      "title": "torch.nn.functional.scaled_dot_product_attention",
+      "year": null,
+      "ieee": "PyTorch contributors, “torch.nn.functional.scaled_dot_product_attention,” PyTorch 2.14 documentation.",
+      "url": "https://docs.pytorch.org/docs/2.14/generated/torch.nn.functional.scaled_dot_product_attention.html",
+      "parts": [
+        5,
+        7,
+        8
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Official versioned API documentation verifies backend selection, evaluation dropout handling, floating-point differences, and non-square causal alignment.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": true
+    },
+    {
+      "number": 32,
+      "id": "lm_eval",
+      "title": "A framework for few-shot language model evaluation",
+      "year": 2023,
+      "ieee": "L. Gao et al., “A framework for few-shot language model evaluation,” version 0.4.0, Zenodo, 2023. doi: 10.5281/zenodo.10256836.",
+      "url": "https://github.com/EleutherAI/lm-evaluation-harness",
+      "parts": [
+        8,
+        10
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Official repository and CITATION.bib verify bibliography. Runtime evaluation must additionally pin the installed revision and task definitions.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": true
+    },
+    {
+      "number": 33,
+      "id": "tinystories_card",
+      "title": "roneneldan/TinyStories dataset card",
+      "year": null,
+      "ieee": "R. Eldan and Y. Li, “roneneldan/TinyStories,” Hugging Face dataset repository and card.",
+      "url": "https://huggingface.co/datasets/roneneldan/TinyStories",
+      "parts": [
+        0,
+        1,
+        3,
+        4,
+        6,
+        7
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Author-published dataset card identifies corpus/files. Acquire and record exact revision/license/data hashes for the actual experiment.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": true
+    },
+    {
+      "number": 34,
+      "id": "fineweb_edu_card",
+      "title": "HuggingFaceFW/fineweb-edu dataset card",
+      "year": null,
+      "ieee": "HuggingFaceFW, “fineweb-edu,” Hugging Face dataset repository and card.",
+      "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu",
+      "parts": [
+        7,
+        8,
+        9,
+        10
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Maintainer dataset card identifies FineWeb-Edu and sample configurations. Dataset access is not evidence that a training run has completed.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": true
+    },
+    {
+      "number": 35,
+      "id": "bert_mini_card",
+      "title": "google/bert_uncased_L-4_H-256_A-4",
+      "year": null,
+      "ieee": "Google, “bert_uncased_L-4_H-256_A-4,” Hugging Face model repository and card.",
+      "url": "https://huggingface.co/google/bert_uncased_L-4_H-256_A-4",
+      "parts": [
+        6
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Publisher model card identifies the 4-layer/256-hidden BERT-Mini family; pin weights, configuration, and tokenizer for numerical checks.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": true
+    },
+    {
+      "number": 36,
+      "id": "gpt2_card",
+      "title": "openai-community/gpt2",
+      "year": null,
+      "ieee": "OpenAI community, “gpt2,” Hugging Face model repository and card.",
+      "url": "https://huggingface.co/openai-community/gpt2",
+      "parts": [
+        7,
+        8,
+        10
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Checkpoint/model card confirms supported reference loading. Pin weights and tokenizer; measure compatibility rather than inferring it from architecture names.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": true
+    },
+    {
+      "number": 37,
+      "id": "bert_code",
+      "title": "BERT official modeling implementation",
+      "year": null,
+      "ieee": "Google Research, “BERT: modeling.py,” official source repository.",
+      "url": "https://github.com/google-research/bert/blob/master/modeling.py",
+      "parts": [
+        6
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Official code provides architecture details for compatibility. Pin a commit before implementation-specific citation.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": true
+    },
+    {
+      "number": 38,
+      "id": "tiktoken",
+      "title": "tiktoken",
+      "year": null,
+      "ieee": "OpenAI, “tiktoken,” official source repository.",
+      "url": "https://github.com/openai/tiktoken",
+      "parts": [
+        7
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Official library documentation identifies the BPE implementation. Pin version and encoding assets for GPT-2 token-ID comparisons.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": true
+    },
+    {
+      "number": 39,
+      "id": "nvidia_rtx4090",
+      "title": "GeForce RTX 4090 official specifications",
+      "year": null,
+      "ieee": "NVIDIA, “GeForce RTX 4090,” official product specifications.",
+      "url": "https://www.nvidia.com/en-us/geforce/graphics-cards/40-series/rtx-4090/",
+      "parts": [
+        0,
+        8
+      ],
+      "primary_source": true,
+      "checked_on": "2026-11-16",
+      "verification_scope": "Official product page confirms 24 GB GDDR6X reference memory configuration. A listed optional comparison device is not evidence of local access or a completed DRM run.",
+      "verification_status": "bibliographic_metadata_and_stated_scope_checked",
+      "full_text_review_complete": false,
+      "runtime_revision_required": true
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "prompts": [
+    {
+      "id": "p01",
+      "category": "story",
+      "text": "Once upon a time, there was a little red"
+    },
+    {
+      "id": "p02",
+      "category": "story",
+      "text": "Lily wanted to build a rocket out of"
+    },
+    {
+      "id": "p03",
+      "category": "story",
+      "text": "A small dog found a box beside"
+    },
+    {
+      "id": "p04",
+      "category": "story",
+      "text": "The rain stopped, and Mia decided to"
+    },
+    {
+      "id": "p05",
+      "category": "story",
+      "text": "Tom opened his book and saw"
+    },
+    {
+      "id": "p06",
+      "category": "story",
+      "text": "The bird could not find its way"
+    },
+    {
+      "id": "p07",
+      "category": "story",
+      "text": "In the garden, a seed began to"
+    },
+    {
+      "id": "p08",
+      "category": "story",
+      "text": "Sam and his friend carried the"
+    },
+    {
+      "id": "p09",
+      "category": "story",
+      "text": "A wooden boat floated toward"
+    },
+    {
+      "id": "p10",
+      "category": "story",
+      "text": "When the sun came up, the cat"
+    },
+    {
+      "id": "p11",
+      "category": "factual",
+      "text": "Water freezes into ice when the temperature"
+    },
+    {
+      "id": "p12",
+      "category": "factual",
+      "text": "The capital city of France is"
+    },
+    {
+      "id": "p13",
+      "category": "factual",
+      "text": "A plant needs water and"
+    },
+    {
+      "id": "p14",
+      "category": "factual",
+      "text": "People use an umbrella when"
+    },
+    {
+      "id": "p15",
+      "category": "factual",
+      "text": "The moon appears in the"
+    },
+    {
+      "id": "p16",
+      "category": "pattern",
+      "text": "She whispered, \"Is anyone"
+    },
+    {
+      "id": "p17",
+      "category": "pattern",
+      "text": "A B C D E F G"
+    },
+    {
+      "id": "p18",
+      "category": "pattern",
+      "text": "cat -> cats, dog -> dogs, bird ->"
+    },
+    {
+      "id": "p19",
+      "category": "pattern",
+      "text": "1 2 3 4 5"
+    },
+    {
+      "id": "p20",
+      "category": "pattern",
+      "text": "red blue red blue red"
+    }
+  ],
+  "sampling": {
+    "greedy_temperature": 0.0,
+    "sample_temperature": 0.8,
+    "top_p": 0.95,
+    "seed": 42
+  }
+}

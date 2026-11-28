@@ -1,0 +1,18 @@
+part: 5
+tier: lesson
+seed: 42
+training:
+  device: cpu
+  steps: 300
+  batch_size: 16
+  context_length: 128
+  learning_rate: 0.001
+  precision: bf16
+  checkpoint_every: 100
+  log_every: 100
+data:
+  dataset: roneneldan/TinyStories
+  train_jsonl: data/tinystories/train.jsonl
+  validation_jsonl: data/tinystories/heldout/documents.jsonl
+  manifest: data/tinystories/manifest.json
+sample_tokens: 40

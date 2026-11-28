@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "tokenizers": {
+    "character": {
+      "file": "data/part07-full/tokenizers/character.json",
+      "part": 7,
+      "sha256": "10d9e8ecdb7f26e206ca02b8aea4f5d569496167ae3b63b5448c1fde9b231053"
+    },
+    "bpe": {
+      "file": "data/part07-full/tokenizers/bpe.json",
+      "part": 7,
+      "sha256": "260a0db4dd021c462a480c148a7ba7f2f17bd4b6a27b8dadfdd1830d463aaed1"
+    },
+    "gpt2": {
+      "file": "data/references/tokenizer-identity.json",
+      "part": 8,
+      "sha256": "63962ea9fa17e3a8a391b33a673459797de1635a20ee109a9263dcefe5b28c12"
+    }
+  },
+  "models": [
+    {
+      "id": "part07-char-short-seed42",
+      "part": 7,
+      "file": "results/part07/full-study/training/char_short-seed42/checkpoints/milestone-600000000-step018311.pt",
+      "sha256": "2d68a4c7f9994c924f42146931609bde1d3fbe62ccf8db6ccb6dc4ab7a571494",
+      "bytes": 359994203,
+      "step": 18311,
+      "targets": 600000000,
+      "parameters": 29984512,
+      "tokenizer": "character",
+      "data_manifest_sha256": "6b368958e92954fcd05950bec69e9f4eaab82f13ebdd2235589050bbe3df5328"
+    },
+    {
+      "id": "part07-char-short-seed43",
+      "part": 7,
+      "file": "results/part07/full-study/training/char_short-seed43/checkpoints/milestone-600000000-step018311.pt",
+      "sha256": "93836bd7b8c17c74751c32ebc5393c6e7f2899d1cd785adad61856b0a182ad2d",
+      "bytes": 359994139,
+      "step": 18311,
+      "targets": 600000000,
+      "parameters": 29984512,
+      "tokenizer": "character",
+      "data_manifest_sha256": "6b368958e92954fcd05950bec69e9f4eaab82f13ebdd2235589050bbe3df5328"
+    },
+    {
+      "id": "part07-char-short-seed44",
+      "part": 7,
+      "file": "results/part07/full-study/training/char_short-seed44/checkpoints/milestone-600000000-step018311.pt",
+      "sha256": "a638fe20f07fb6333cdca86be22c88764f5bae9f9b7275613033667d41feead0",
+      "bytes": 359994139,
+      "step": 18311,
+      "targets": 600000000,
+      "parameters": 29984512,
+      "tokenizer": "character",
+      "data_manifest_sha256": "6b368958e92954fcd05950bec69e9f4eaab82f13ebdd2235589050bbe3df5328"
+    },
+    {
+      "id": "part07-char-long-seed42",
+      "part": 7,
+      "file": "results/part07/full-study/training/char_long-seed42/checkpoints/milestone-600000000-step018311.pt",
+      "sha256": "27bf7b12ff8cf9ba7745702f10d141545d3c1c036282a234350f32905241393d",
+      "bytes": 359989595,
+      "step": 18311,
+      "targets": 600000000,
+      "parameters": 29984128,
+      "tokenizer": "character",
+      "data_manifest_sha256": "6b368958e92954fcd05950bec69e9f4eaab82f13ebdd2235589050bbe3df5328"
+    },
+    {
+      "id": "part07-char-long-seed43",
+      "part": 7,
+      "file": "results/part07/full-study/training/char_long-seed43/checkpoints/milestone-600000000-step018311.pt",
+      "sha256": "d6e46a82ad0cca38f3f84123c9843d8aae4c89bf1e8d820763bacba4c2aa4e01",
+      "bytes": 359991003,
+      "step": 18311,
+      "targets": 600000000,
+      "parameters": 29984128,
+      "tokenizer": "character",
+      "data_manifest_sha256": "6b368958e92954fcd05950bec69e9f4eaab82f13ebdd2235589050bbe3df5328"
+    },
+    {
+      "id": "part07-char-long-seed44",
+      "part": 7,
+      "file": "results/part07/full-study/training/char_long-seed44/checkpoints/milestone-600000000-step018311.pt",
+      "sha256": "00296d9619675e2798a5b37eaff86ba9f038682752892fa4e74f5bbe24c8230e",
+      "bytes": 359989595,
+      "step": 18311,
+      "targets": 600000000,
+      "parameters": 29984128,
+      "tokenizer": "character",
+      "data_manifest_sha256": "6b368958e92954fcd05950bec69e9f4eaab82f13ebdd2235589050bbe3df5328"
+    },
+    {
+      "id": "part07-bpe-seed42",
+      "part": 7,
+      "file": "results/part07/full-study/training/bpe-seed42/checkpoints/milestone-600000000-step018311.pt",
+      "sha256": "da26102dcd7d5c559bba5496a816579d188137c66584c92b14c31d6da3775494",
+      "bytes": 359448923,
+      "step": 18311,
+      "targets": 600000000,
+      "parameters": 29939072,
+      "tokenizer": "bpe",
+      "data_manifest_sha256": "60f57df212670d0290b4fd80381d68ba07eee80199a7fcb7b4454bddcfbf5993"
+    },
+    {
+      "id": "part07-bpe-seed43",
+      "part": 7,
+      "file": "results/part07/full-study/training/bpe-seed43/checkpoints/milestone-600000000-step018311.pt",
+      "sha256": "0f8cd9dff2a9240fc92fba327eeda748564a8e240b00b62f7fc3fd0dfba03f4d",
+      "bytes": 359448859,
+      "step": 18311,
+      "targets": 600000000,
+      "parameters": 29939072,
+      "tokenizer": "bpe",
+      "data_manifest_sha256": "60f57df212670d0290b4fd80381d68ba07eee80199a7fcb7b4454bddcfbf5993"
+    },
+    {
+      "id": "part07-bpe-seed44",
+      "part": 7,
+      "file": "results/part07/full-study/training/bpe-seed44/checkpoints/milestone-600000000-step018311.pt",
+      "sha256": "3e85206a4b32ea23c49b9dcc4b885ac6b198789a1d3da85ab93b00eb8e887ce9",
+      "bytes": 359448859,
+      "step": 18311,
+      "targets": 600000000,
+      "parameters": 29939072,
+      "tokenizer": "bpe",
+      "data_manifest_sha256": "60f57df212670d0290b4fd80381d68ba07eee80199a7fcb7b4454bddcfbf5993"
+    },
+    {
+      "id": "part08-125m-100m",
+      "part": 8,
+      "file": "results/part08/training/checkpoints/milestone-step00763.pt",
+      "sha256": "bc68e452d00b5f8b4952a04174fbe5f0cf36ecb979e3a95b6ab58046f07b0165",
+      "bytes": 1502976667,
+      "step": 763,
+      "targets": 100007936,
+      "parameters": 125226240,
+      "tokenizer": "gpt2",
+      "also_used_in": [
+        9
+      ]
+    },
+    {
+      "id": "part08-125m-300m",
+      "part": 8,
+      "file": "results/part08/training/checkpoints/milestone-step02289.pt",
+      "sha256": "aa3a5e03a40638f8f841e00536b2f3aa95d4795652f57a92efe12abfbaccd1a5",
+      "bytes": 1502976667,
+      "step": 2289,
+      "targets": 300023808,
+      "parameters": 125226240,
+      "tokenizer": "gpt2",
+      "also_used_in": []
+    },
+    {
+      "id": "part08-125m-500m",
+      "part": 8,
+      "file": "results/part08/training/checkpoints/milestone-step03815.pt",
+      "sha256": "4165f39f7075eea482a3c6cfdc26c2f18b6fbfc763be503d0170f33893ac37fa",
+      "bytes": 1502976667,
+      "step": 3815,
+      "targets": 500039680,
+      "parameters": 125226240,
+      "tokenizer": "gpt2",
+      "also_used_in": [
+        10
+      ]
+    },
+    {
+      "id": "part09-drm-gpt-10m",
+      "part": 9,
+      "file": "results/part09/short-study/ladder/drm-gpt-10m/checkpoints/milestone-step00061.pt",
+      "sha256": "9bf7a79742d4d1b28e2f62d53190c250e153a12943dee5d0bb883ce646d2dcf9",
+      "bytes": 119106587,
+      "step": 61,
+      "targets": 7995392,
+      "parameters": 9915520,
+      "tokenizer": "gpt2"
+    },
+    {
+      "id": "part09-drm-gpt-18m",
+      "part": 9,
+      "file": "results/part09/short-study/ladder/drm-gpt-18m/checkpoints/milestone-step00111.pt",
+      "sha256": "4290ca3f752111f59df36d95682e699b8df7573c3aa2bb73eeee10ee07254cb7",
+      "bytes": 217689947,
+      "step": 111,
+      "targets": 14548992,
+      "parameters": 18129152,
+      "tokenizer": "gpt2"
+    },
+    {
+      "id": "part09-drm-gpt-30m-fw",
+      "part": 9,
+      "file": "results/part09/short-study/ladder/drm-gpt-30m-fw/checkpoints/milestone-step00188.pt",
+      "sha256": "cd1651a81c237fccc98400d96f3b2cf4656fc2207be8bd8fb626241b158309ae",
+      "bytes": 368932187,
+      "step": 188,
+      "targets": 24641536,
+      "parameters": 30732672,
+      "tokenizer": "gpt2"
+    },
+    {
+      "id": "part09-drm-gpt-46m",
+      "part": 9,
+      "file": "results/part09/short-study/ladder/drm-gpt-46m/checkpoints/milestone-step00279.pt",
+      "sha256": "51a67b58b3da941d3371512d047f919fbfb844d628c76da3d68dd1109b1959b0",
+      "bytes": 548485979,
+      "step": 279,
+      "targets": 36569088,
+      "parameters": 45695488,
+      "tokenizer": "gpt2"
+    },
+    {
+      "id": "part09-drm-gpt-77m",
+      "part": 9,
+      "file": "results/part09/short-study/ladder/drm-gpt-77m/checkpoints/milestone-step00474.pt",
+      "sha256": "90c9794bc44a0cecf7f1a6e0f9bc8d8f29182c325a3d562bba545e256e1d170e",
+      "bytes": 933655643,
+      "step": 474,
+      "targets": 62128128,
+      "parameters": 77788160,
+      "tokenizer": "gpt2"
+    },
+    {
+      "id": "part10-base",
+      "part": 10,
+      "stage": "base",
+      "status": "awaiting_measured_receipt",
+      "step": 382,
+      "targets": 50069504,
+      "parameters": 30732672,
+      "tokenizer": "gpt2"
+    },
+    {
+      "id": "part10-rmsnorm",
+      "part": 10,
+      "stage": "rmsnorm",
+      "status": "awaiting_measured_receipt",
+      "step": 382,
+      "targets": 50069504,
+      "parameters": 30727680,
+      "tokenizer": "gpt2"
+    },
+    {
+      "id": "part10-rope",
+      "part": 10,
+      "stage": "rope",
+      "status": "awaiting_measured_receipt",
+      "step": 382,
+      "targets": 50069504,
+      "parameters": 29941248,
+      "tokenizer": "gpt2"
+    },
+    {
+      "id": "part10-swiglu",
+      "part": 10,
+      "stage": "swiglu",
+      "status": "awaiting_measured_receipt",
+      "step": 382,
+      "targets": 50069504,
+      "parameters": 29944320,
+      "tokenizer": "gpt2"
+    },
+    {
+      "id": "part10-gqa",
+      "part": 10,
+      "stage": "gqa",
+      "status": "awaiting_measured_receipt",
+      "step": 382,
+      "targets": 50069504,
+      "parameters": 28761600,
+      "tokenizer": "gpt2"
+    },
+    {
+      "id": "part10-qknorm",
+      "part": 10,
+      "stage": "qknorm",
+      "status": "awaiting_measured_receipt",
+      "step": 382,
+      "targets": 50069504,
+      "parameters": 28762368,
+      "tokenizer": "gpt2"
+    }
+  ]
+}
